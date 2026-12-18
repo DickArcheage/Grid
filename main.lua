@@ -5,8 +5,8 @@ local api = require("api")
 local GridAddon = {
 	name = "Grid",
 	author = "Dick",
-	version = "1.1",
-	desc = "Grid to perfect your UI"
+	version = "1.2",
+	desc = "Grid to align your UI"
 }
 
 local SETTINGS_FILE = "Grid_settings.lua"
