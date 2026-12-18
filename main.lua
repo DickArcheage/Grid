@@ -5,8 +5,8 @@ local api = require("api")
 local GridAddon = {
 	name = "Grid",
 	author = "Dick",
-	version = "1.0",
-	desc = "Grid to align your UI"
+	version = "1.1",
+	desc = "Grid to perfect your UI"
 }
 
 local SETTINGS_FILE = "Grid_settings.lua"
@@ -159,6 +159,7 @@ local function applyGridVisibility(visible)
 	settings.showGrid = visible and true or false
 	if overlay ~= nil then overlay:Show(settings.showGrid) end
 	saveGridSetting()
+	api.Log:Info(settings.showGrid and "Grid: Enabled" or "Grid: Disabled")
 end
 
 local function createSettingsWindow()
