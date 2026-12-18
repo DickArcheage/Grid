@@ -6,7 +6,7 @@ local GridAddon = {
 	name = "Grid",
 	author = "Dick",
 	version = "1.0",
-	desc = "Grid to perfect your UI"
+	desc = "Grid to align your UI"
 }
 
 local SETTINGS_FILE = "Grid_settings.lua"
